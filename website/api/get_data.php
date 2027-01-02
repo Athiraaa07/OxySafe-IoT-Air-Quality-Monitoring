@@ -63,4 +63,3 @@ echo json_encode([
     'level'        => aqiLevel($aqi, $caution, $danger),
     'category'     => aqiCategory($aqi),
 ]);
-}
